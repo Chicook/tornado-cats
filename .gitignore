@@ -21,7 +21,6 @@ node_modules/
 build/
 Verifier.sol
 tmp/
-.vscode
 
 # MkDocs
 book-build
@@ -30,3 +29,4 @@ venv-mkdocs
 
 # Draft
 _*.md
+config.bat
